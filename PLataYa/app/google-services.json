@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "444673358850",
+    "project_id": "plataya-c3d3e",
+    "storage_bucket": "plataya-c3d3e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444673358850:android:66791c8f665553bb633b1b",
+        "android_client_info": {
+          "package_name": "com.example.plataya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC69NkPhdYrzzYbsXi7Zs30GSwuJHPzog8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
